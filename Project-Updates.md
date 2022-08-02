@@ -3,5 +3,3 @@ Since my contributions to my open source NeRF project for OSS are just documenta
 * https://github.com/NeRF-or-Nothing/TensoRF/commit/8437c77ab0f40d22b450a9097583217430e60dd8
 * https://github.com/NeRF-or-Nothing/TensoRF/commit/68442038d0bd2f126354b9211572b9858cd4893d
 * https://github.com/NeRF-or-Nothing/TensoRF/commit/d86b00062150487f72c5a789516867697fa20dc8
-
-# Week Two Progress Update
