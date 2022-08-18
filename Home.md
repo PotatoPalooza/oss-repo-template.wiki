@@ -1,3 +1,3 @@
 Welcome to the oss-repo-template wiki!
 
-See the sidebar at the left to view my blogs ->
+See the sidebar at the right to view my blogs ->
